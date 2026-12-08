@@ -1,0 +1,22 @@
+# .NET / Visual Studio / VS Code
+bin/
+obj/
+.vs/
+*.user
+*.suo
+*.userosscache
+*.sln.docstates
+TestResults/
+*.trx
+*.coverage
+
+# Bancos SQLite locais gerados em execução/testes
+*.db
+*.db-shm
+*.db-wal
+
+# Arquivos de ambiente local e logs
+*.log
+.DS_Store
+Thumbs.db
+

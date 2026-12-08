@@ -1,0 +1,18 @@
+@ExoApi_Host = http://localhost:5063
+
+### 1. Listar todos os projetos (JSON)
+GET {{ExoApi_Host}}/api/projetos
+Accept: application/json
+
+### 2. Listar todos os projetos (XML)
+GET {{ExoApi_Host}}/api/projetos
+Accept: application/xml
+
+### 3. Fazer login como Admin (copie o token retornado)
+POST {{ExoApi_Host}}/api/login
+Content-Type: application/json
+
+{
+  "email": "admin@exoapi.com",
+  "senha": "Admin@123"
+}
